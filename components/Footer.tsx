@@ -16,10 +16,44 @@ import {
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
+  // 👇 Updated to include real URLs and our new SEO Links
   const footerLinks = [
-    { title: "Product", links: ["Features", "Pricing", "Updates", "Integrations"] },
-    { title: "Support", links: ["Help Center", "Documentation", "Contact Us", "Status"] },
-    { title: "Legal", links: ["Privacy Policy", "Terms of Service", "Cookie Policy", "Security"] }
+    { 
+      title: "Product", 
+      links: [
+        { name: "Features", href: "#" },
+        { name: "Pricing", href: "/pricing" },
+        { name: "Updates", href: "#" },
+        { name: "Parent App", href: "/features/parent-app" }
+      ] 
+    },
+    { 
+      title: "Top Solutions", 
+      links: [
+        { name: "Best School ERP", href: "/top-school-management-erp" },
+        { name: "Fee Management", href: "/features/fee-management" },
+        { name: "CBSE School ERP", href: "/solutions/cbse" },
+        { name: "Attendance System", href: "/features/attendance-management" }
+      ] 
+    },
+    { 
+      title: "Popular Cities", 
+      links: [
+        { name: "ERP in Gurugram", href: "/locations/gurugram" },
+        { name: "ERP in Delhi", href: "/locations/delhi" },
+        { name: "ERP in Mumbai", href: "/locations/mumbai" },
+        { name: "ERP in Bangalore", href: "/locations/bangalore" }
+      ] 
+    },
+    { 
+      title: "Company", 
+      links: [
+        { name: "Help Center", href: "#" },
+        { name: "Contact Us", href: "/contact" },
+        { name: "Privacy Policy", href: "#" },
+        { name: "Terms of Service", href: "#" }
+      ] 
+    }
   ];
 
   // Manual SVGs for Socials to avoid "Export not found" errors
@@ -80,7 +114,7 @@ export default function Footer() {
               Start Free Trial <ArrowRight size={20} />
             </Link>
             <Link 
-              href="/demo"
+              href="/contact"
               className="bg-white border border-slate-200 hover:border-indigo-200 hover:bg-indigo-50/30 text-slate-700 font-bold px-8 py-4 rounded-2xl transition-all flex items-center justify-center"
             >
               Book a Demo
@@ -88,11 +122,11 @@ export default function Footer() {
           </div>
         </motion.div>
 
-        {/* --- Main Links Grid --- */}
-        <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-20">
+        {/* --- Main Links Grid (Updated to lg:grid-cols-6) --- */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-8 gap-y-12 mb-20">
           
-          <div className="lg:col-span-2">
-            <Link href="/" className="flex items-center gap-3 mb-6">
+          <div className="col-span-2 md:col-span-3 lg:col-span-2">
+            <Link href="/" className="flex items-center gap-3 mb-6 w-fit">
               <div className="bg-gradient-to-br from-[#8b5cf6] to-[#6366f1] p-2.5 rounded-2xl shadow-lg shadow-indigo-200">
                 <GraduationCap className="text-white" size={26} />
               </div>
@@ -109,16 +143,7 @@ export default function Footer() {
                   className="p-3 rounded-xl bg-white border border-slate-100 text-slate-400 hover:text-[#6366f1] hover:border-indigo-100 hover:shadow-md transition-all"
                   aria-label={social.name}
                 >
-                  <svg 
-                    width="20" 
-                    height="20" 
-                    viewBox="0 0 24 24" 
-                    fill="none" 
-                    stroke="currentColor" 
-                    strokeWidth="2" 
-                    strokeLinecap="round" 
-                    strokeLinejoin="round"
-                  >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     {social.path}
                   </svg>
                 </Link>
@@ -126,6 +151,7 @@ export default function Footer() {
             </div>
           </div>
 
+          {/* Render our updated links */}
           {footerLinks.map((section, idx) => (
             <div key={idx} className="col-span-1">
               <h3 className="text-slate-900 font-bold mb-7 text-sm uppercase tracking-[0.15em]">{section.title}</h3>
@@ -133,10 +159,10 @@ export default function Footer() {
                 {section.links.map((link, i) => (
                   <li key={i}>
                     <Link 
-                      href="#" 
+                      href={link.href} 
                       className="text-slate-500 hover:text-[#6366f1] text-[15px] font-medium transition-colors flex items-center group w-fit"
                     >
-                      {link}
+                      {link.name}
                       <ArrowUpRight size={14} className="ml-1 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
                     </Link>
                   </li>

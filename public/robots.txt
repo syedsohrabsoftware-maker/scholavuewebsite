@@ -1,0 +1,27 @@
+# ScholaVue robots.txt for search engine crawlers
+User-agent: *
+Allow: /
+Allow: /features
+Allow: /pricing
+Allow: /solutions
+Allow: /resources
+Allow: /contact
+Allow: /signup
+
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /*.pdf$
+Disallow: /login
+Disallow: /logout
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.schoolmanagementsoftwares.com/sitemap.xml
+
+# Crawl delay to be friendly to servers
+Crawl-delay: 1

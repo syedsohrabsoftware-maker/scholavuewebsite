@@ -1,0 +1,60 @@
+{
+  "organization": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ScholaVue",
+    "url": "https://www.schoolmanagementsoftwares.com",
+    "logo": "https://www.schoolmanagementsoftwares.com/logo.png",
+    "description": "Premium School Management SaaS for Indian Schools",
+    "foundingDate": "2024",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gurugram",
+      "addressRegion": "Haryana",
+      "addressCountry": "IN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Customer Service",
+      "telephone": "+91-73034-29397",
+      "areaServed": "IN",
+      "availableLanguage": ["English", "Hindi"]
+    },
+    "sameAs": [
+      "https://www.facebook.com/scholavue",
+      "https://twitter.com/scholavue",
+      "https://www.linkedin.com/company/scholavue"
+    ]
+  },
+  "softwareApplication": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ScholaVue School ERP",
+    "operatingSystem": "Web, Windows, Mac, iOS, Android",
+    "applicationCategory": "EducationalApplication",
+    "description": "All-in-one cloud-based school management platform for Indian schools, featuring attendance, fees, and CBSE compliant report cards.",
+    "url": "https://www.schoolmanagementsoftwares.com",
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "INR",
+      "lowPrice": "0",
+      "offerCount": "1"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "250"
+    }
+  },
+  "website": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ScholaVue",
+    "url": "https://www.schoolmanagementsoftwares.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.schoolmanagementsoftwares.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+}

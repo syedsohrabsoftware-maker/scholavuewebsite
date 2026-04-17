@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, MessageCircle } from 'lucide-react';
 
 export default function WhatsAppBadge() {
-  const number = "919999999999"; // ✅ Apna number yahan daalo
+  const number = "917303429397"; // ✅ Apna number yahan daalo
   const msg = "Hi ScholaVue, I'm looking for a demo of the School Management Software.";
   
   const [showPrompt, setShowPrompt] = useState(false);
